@@ -2,12 +2,12 @@
 
 Repository of miscellaneous utilities for managing and processing Slocum glider data.
 
-##Contents##
+## Contents
 
 - [processDbds.sh](#converting-and-merging-binary-data-files): bash script for converting and merging Slocum glider binary data files to ascii.
 - [sortDbds.sh](#chronological-sorting-of-binary-data-files): bash script for chronololgically sorting Slocum glider binary data files.
 
-###Converting and Merging Binary Data Files###
+### Converting and Merging Binary Data Files
 
 [processDbds.sh]() is a bash script used to convert Slocum binary data files to ascii and merge the flight and science datasets.  You must download the following folder in order to run the script:
 
@@ -31,7 +31,7 @@ This will convert all binary files in <b>BINARY_SOURCE_DIR</b>, merge the flight
 
 The script has a number of options to allow for the filtering of unwanted sensors, which can result in significantly smaller file sizes, as well as creating Matlab-compatible files.
 
-###Chronological Sorting of Binary Data Files###
+### Chronological Sorting of Binary Data Files
 
 [sortDbds.sh](https://github.com/kerfoot/slocum/blob/master/sortDbds.sh) is a bash script that parsed the header lines of one or more Slocum glider binary data files and displays the results to STDOUT.  This output can then be sorted and passed to awk to provide the chronologically ascending sorted file order, i.e.:
 
