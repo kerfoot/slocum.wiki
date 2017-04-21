@@ -2,6 +2,8 @@
 
 Repository of miscellaneous utilities for managing and processing Slocum glider data.
 
+An in-depth discussion of the Slocum glider native file format and conversion process can be found [here](https://github.com/kerfoot/spt/wiki/Slocum-Glider-Data-File-Primer).
+
 ## Contents
 
 - [processDbds.sh](#converting-and-merging-binary-data-files): bash script for converting and merging Slocum glider binary data files to ascii.
